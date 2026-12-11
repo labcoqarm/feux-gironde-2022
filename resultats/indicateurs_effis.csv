@@ -1,0 +1,4 @@
+produit,surface_detectee_ha,surface_effis_ha,vrais_positifs,faux_positifs,faux_negatifs,vrais_negatifs,precision_globale,commission,omission,f1,iou
+dNBR Sentinel-2 (10 m),22642.56,20383.94,1691232,573024,347162,17181040,0.954,0.253,0.17,0.786,0.648
+Perte GFC 2022 (30 m),5919.3,20460.69,42428,23342,184913,1955171,0.906,0.355,0.813,0.29,0.169
+Perte GFC 2022 ou 2023 (30 m),12842.46,20460.69,98591,44103,128750,1934410,0.922,0.309,0.566,0.533,0.363

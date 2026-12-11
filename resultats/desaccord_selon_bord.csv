@@ -1,0 +1,11 @@
+produit,distance_bord_m,pixels,desaccord
+dNBR Sentinel-2 (10 m),0-30,523724,0.171
+dNBR Sentinel-2 (10 m),30-100,900833,0.165
+dNBR Sentinel-2 (10 m),100-300,840750,0.147
+dNBR Sentinel-2 (10 m),300-1000,822096,0.043
+dNBR Sentinel-2 (10 m),1000 et plus,16705055,0.031
+Perte GFC 2022 (30 m),0-30,45873,0.853
+Perte GFC 2022 (30 m),30-100,90293,0.76
+Perte GFC 2022 (30 m),100-300,105177,0.587
+Perte GFC 2022 (30 m),300-1000,101757,0.165
+Perte GFC 2022 (30 m),1000 et plus,1862754,0.012

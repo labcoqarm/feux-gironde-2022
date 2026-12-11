@@ -1,0 +1,9 @@
+donnees/*
+# seul l'échantillon photo-interprété est publié, pour que les indicateurs puissent être recalculés
+!donnees/reference/
+donnees/reference/*
+!donnees/reference/echantillon_a_interpreter.gpkg
+resultats/*.tif
+*.pdf
+__pycache__/
+*_backup.qgz

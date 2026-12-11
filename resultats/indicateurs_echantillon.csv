@@ -1,0 +1,3 @@
+produit,points,precision_globale,precision_utilisateur_brule,precision_producteur_brule,surface_brulee_estimee_ha,ic95_ha
+dNBR Sentinel-2 (10 m),300,0.947,0.64,0.861,16828.332,3669.675
+Perte GFC 2022 (30 m),300,0.88,0.653,0.151,25696.133,9814.248
