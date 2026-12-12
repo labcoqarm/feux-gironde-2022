@@ -18,7 +18,7 @@ Le radar Sentinel-1 n'est pas validé comme troisième produit : l'étape 6 mont
 
 ## Résultats contre EFFIS
 
-Sur la forêt comparée, le dNBR détecte 22 643 ha pour 20 384 ha brûlés selon EFFIS. Il en ajoute 25 % hors des contours (commission) et en oublie 17 % (omission), soit un F1 de 0,79. Son désaccord avec EFFIS est de 17 % à moins de 30 m d'un bord de contour et de 3 % au-delà de 1 km : l'essentiel de l'écart se joue en lisière.
+Sur la forêt comparée, le dNBR détecte 22 643 ha pour 20 384 ha brûlés selon EFFIS. Il en ajoute 25 % hors des contours (commission) et en oublie 17 % (omission), soit un F1 de 0,79. Son désaccord avec EFFIS est de 17 % à moins de 30 m d'un bord de contour et de 3 % au-delà de 1 km : la plus grande part de l'écart se joue en lisière.
 
 La perte GFC 2022 ne retrouve que 19 % de la surface brûlée (omission de 81 %). Dans les contours EFFIS, GFC date plus de pixels perdus en 2023 (25 %) qu'en 2022 (19 %), et 27 % n'ont aucune perte. En comptant 2022 et 2023, l'omission tombe à 57 %.
 
