@@ -81,6 +81,7 @@ def main():
     # titre tiré des chiffres du dNBR seul : pour GFC, le désaccord près des bords vient surtout des oublis à l'intérieur des feux
     d = bords[bords.produit == NOMS[10]].set_index("distance_bord_m").desaccord * 100
     ax.set_title(f"dNBR : {d['0-30']:.0f} % de désaccord à moins de 30 m d'un bord, {d['1000 et plus']:.0f} % au-delà de 1 km", loc="left", fontsize=10, fontweight="bold")
+    fig.text(0.01, -0.06, "Forêt seule (ESA WorldCover 2021). Sources : Copernicus Sentinel-2, Hansen et al. (2013) GFC v1.13, EFFIS.", fontsize=7.5, color=GRIS)
     fig.savefig(C.RESULTATS / "fig2_desaccord_bord.png", dpi=200, bbox_inches="tight")
     print(f"Étape 5 terminée : figures dans {C.RESULTATS}")
 
